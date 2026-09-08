@@ -729,7 +729,7 @@
   </link>
   <link name="palm_link">
     <inertial>
-      <origin xyz="0.000801683036 0.00251228014 0.0341939388" rpy="0 0 0" /><mass value="0.6816" /><inertia ixx="0.000961938" ixy="3.83032e-06" ixz="-2.17156e-05" iyy="0.00082563" iyz="-6.37652e-05" izz="0.000351995" /></inertial>
+      <origin xyz="0.00080170656 0.00251235386 0.034195221" rpy="0 0 0" /><mass value="0.68158" /><inertia ixx="0.000961698" ixy="3.83036e-06" ixz="-2.17149e-05" iyy="0.00082539" iyz="-6.3763e-05" izz="0.000351795" /></inertial>
     <visual>
       <origin xyz="0. 0. 0." rpy="1.5707872 0. 0. " />
       <geometry>
