@@ -84,7 +84,7 @@ RL-only canonical outputs (2026-09-05 line-up, one per end-effector, both arms):
 
 Common to all four: head_v1 on `body_link` at z=0.750 (B4 measurement pending) — the head
 links/joints/masses come from the URDF, but their geometry is the Fusion USD itself:
-`tools/build_usd.py` grafts `hdgp/assets/simulation_setting/head_v1/usd/head_v1.usda` under
+`tools/build_usd.py` grafts `hdgp/assets/robot/head_v1/usd/head_v1.usda` under
 each head link (`<root>/head_{base,mid,camera}/head_v1/...`, materials and the D435i optical
 frames `head_camera/head_v1/camera_link/{color,depth,left_ir,right_ir,ir_projector}_frame`
 included, referenced physics stripped; ⚠ the RGB lens is the `ir_projector_frame` aperture —
@@ -173,7 +173,7 @@ Run commands from anywhere unless noted.
 ### Generate all RL URDFs
 
 ```bash
-# head 를 Fusion 내보내기(hdgp/assets/simulation_setting/head_v1)에서 갱신했을 때만:
+# head 를 Fusion 내보내기(hdgp/assets/robot/head_v1)에서 갱신했을 때만:
 python3 /home/user/rl_ws/urdf/tools/import_head_v1.py
 # 양팔 스톡 그리퍼 소스(xacro, ROS humble 필요) — 벤더 xacro 가 바뀌었을 때만:
 bash /home/user/rl_ws/urdf/tools/gen_gripper_bi_source.sh

@@ -102,7 +102,7 @@ _RGB_FRAME: dict[str, str] = {}
 #   orientation) that the importer cannot reproduce. The URDF import still defines
 #   the head links/joints/masses (kinematics, control); graft_head_v1() then swaps
 #   each head link's imported visuals+collisions for a reference to head_v1.usda.
-HEAD_V1_USD = ROOT.parent / "hdgp" / "assets" / "simulation_setting" / "head_v1" / "usd" / "head_v1.usda"
+HEAD_V1_USD = ROOT.parent / "hdgp" / "assets" / "robot" / "head_v1" / "usd" / "head_v1.usda"   # 12.09: assets/simulation_setting/head_v1 에서 옮김
 HEAD_V1_DATA = ROOT / "vendor" / "head_v1" / "head_data.json"
 HEAD_V1_ROOT_PRIM = "/HeadV1"
 HEAD_V1_LINKS = ("base_link", "pan_link", "tilt_link", "camera_link")
@@ -577,7 +577,7 @@ def relativize_head_reference(usd_path: Path, asset: str) -> int:
       24576 env 에 73,728줄이 되어 씬 구축을 늦춘다.
       ⚠**머리 지오메트리가 서버 학습에서 통째로 빠져 있었다**는 뜻이기도 하다.
 
-    상대경로는 hdgp 배치(`assets/robot/<asset>/` → `assets/simulation_setting/`) 기준이라
+    상대경로는 hdgp 배치(`assets/robot/<asset>/` → `assets/robot/head_v1/`) 기준이라
     빌드 디렉터리에서는 해석되지 않는다. 그래서 이 변환은 **모든 편집이 끝난 뒤**에 하고,
     head graft 검증은 sync 후 hdgp 사본에서 한다(main 참조).
     """

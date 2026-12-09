@@ -200,7 +200,7 @@ DG-5F-M 결과: 손 링크 **31 → 29** (벤더 28 + `palm_ee`), 전체 84 → 
 ## 4. 외부 참조는 **상대경로**
 
 `build_usd.relativize_head_reference()` 가 `convert()` 의 **마지막**에 head_v1 참조를
-hdgp 배치 기준 상대경로(`../../simulation_setting/head_v1/usd/head_v1.usda`)로 다시 쓴다.
+hdgp 배치 기준 상대경로(`../head_v1/usd/head_v1.usda`)로 다시 쓴다.
 
 여태 빌드 머신의 절대경로(`/home/user/rl_ws/...`)가 박혀 학습 서버(`/home/oem/...`)에서
 열리지 않았다. 참조 대상은 서버에도 **있었다** — 경로만 틀렸다. 치명적이지 않아 경고로만
