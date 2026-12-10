@@ -25,6 +25,8 @@ from crop_link7_flange import ensure_link7_flange_mesh  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "generated" / "rl"
+# Old checkout locations baked into generated/source/*.urdf (xacro output). 12.10 repo moved to ~/r2s.
+LEGACY_REPO_ROOTS = (Path("/home/user/r2s/robot_descriptions"),)
 ASSET_ROOTS = {
     "openarm_description": ROOT / "vendor" / "openarm_description",
     "dg_description": ROOT / "vendor" / "delto_m_ros2" / "dg_description",
@@ -353,22 +355,22 @@ def add(mapping: dict[str, str], old: str, new: str) -> None:
 
 def normalize_mesh_uri(uri: str) -> str:
     """Convert package:// and legacy absolute mesh references into file:// URIs."""
-    legacy_root_map = {
-        ROOT / "openarm_description": ROOT / "vendor" / "openarm_description",
-        ROOT / "RH56F1": ROOT / "vendor" / "RH56F1",
-    }
+    legacy_subdir_map = {"openarm_description": "vendor/openarm_description", "RH56F1": "vendor/RH56F1"}
 
     package_prefix = "package://"
     if not uri.startswith(package_prefix):
         file_prefix = "file://"
         if uri.startswith(file_prefix):
             path = Path(uri[len(file_prefix) :])
-            for old_root, new_root in legacy_root_map.items():
+            # 12.10: xacro sources keep the repo path they were built at; re-anchor to ROOT.
+            for repo_root in (ROOT, *LEGACY_REPO_ROOTS):
                 try:
-                    relpath = path.relative_to(old_root)
+                    relpath = path.relative_to(repo_root)
                 except ValueError:
                     continue
-                return f"file://{(new_root / relpath).resolve()}"
+                if relpath.parts and relpath.parts[0] in legacy_subdir_map:
+                    relpath = Path(legacy_subdir_map[relpath.parts[0]], *relpath.parts[1:])
+                return f"file://{(ROOT / relpath).resolve()}"
         return uri
 
     remainder = uri[len(package_prefix) :]

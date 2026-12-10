@@ -718,3 +718,12 @@ def test_rh56f1_v2_decomposition_params_explicit_mirrored_and_budgeted() -> None
     per_hand = sum(v["maxConvexHulls"] for k, v in params.items() if k.startswith("r_hl_"))
     assert per_hand <= RH56F1_V2_HULL_BUDGET_PER_HAND  # 손 링크 decomposition 조각 상한(hull 링크 2개 별도)
     assert gen.convex_decomposition_params("openarm_rh56f1_bi_v2") == params
+
+
+def test_legacy_repo_paths_reanchored_to_root() -> None:
+    old = gen.LEGACY_REPO_ROOTS[0]
+    assert gen.normalize_mesh_uri(f"file://{old}/install/x.STL") == f"file://{gen.ROOT}/install/x.STL"
+    assert gen.normalize_mesh_uri(f"file://{old}/openarm_description/m.dae") == (
+        f"file://{gen.ROOT}/vendor/openarm_description/m.dae"
+    )
+    assert gen.normalize_mesh_uri("file:///elsewhere/m.stl") == "file:///elsewhere/m.stl"
