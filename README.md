@@ -11,7 +11,7 @@ The important separation is:
 ## Current Structure
 
 ```text
-/home/user/rl_ws/urdf
+/home/user/r2s/robot_descriptions
 ├── assemblies/                 # Local composition xacro files
 ├── config/                     # Local controller configs
 ├── docs/                       # Plans and notes
@@ -35,7 +35,7 @@ The important separation is:
 
 ### Why Vendor Packages Are Under `vendor/`
 
-Imported/reference packages are grouped under `vendor/` so local composition files and generated training assets are not mixed with upstream source trees. Launch files and helper scripts use explicit `vendor/...` filesystem paths where needed. Xacro files still use ROS package names such as `$(find openarm_description)`, so source `/home/user/rl_ws/urdf/install/setup.bash` or rebuild the workspace before processing those xacros.
+Imported/reference packages are grouped under `vendor/` so local composition files and generated training assets are not mixed with upstream source trees. Launch files and helper scripts use explicit `vendor/...` filesystem paths where needed. Xacro files still use ROS package names such as `$(find openarm_description)`, so source `/home/user/r2s/robot_descriptions/install/setup.bash` or rebuild the workspace before processing those xacros.
 
 ## Directory Details
 
@@ -174,12 +174,12 @@ Run commands from anywhere unless noted.
 
 ```bash
 # head 를 Fusion 내보내기(hdgp/assets/robot/head_v1)에서 갱신했을 때만:
-python3 /home/user/rl_ws/urdf/tools/import_head_v1.py
+python3 /home/user/r2s/robot_descriptions/tools/import_head_v1.py
 # 양팔 스톡 그리퍼 소스(xacro, ROS humble 필요) — 벤더 xacro 가 바뀌었을 때만:
-bash /home/user/rl_ws/urdf/tools/gen_gripper_bi_source.sh
-python3 /home/user/rl_ws/urdf/tools/generate_rl_urdf.py          # URDF + manifest + 자기충돌 감사
-/home/user/rl_ws/IsaacLab/isaaclab.sh -p tools/build_usd.py --sync-hdgp   # USD 4종 -> hdgp/assets/robot/
-python3 /home/user/rl_ws/urdf/tools/gen_fabric_urdfs.py --sync-hdgp        # Fabrics IK URDF 7종
+bash /home/user/r2s/robot_descriptions/tools/gen_gripper_bi_source.sh
+python3 /home/user/r2s/robot_descriptions/tools/generate_rl_urdf.py          # URDF + manifest + 자기충돌 감사
+/home/user/learning_ws/IsaacLab/isaaclab.sh -p tools/build_usd.py --sync-hdgp   # USD 4종 -> hdgp/assets/robot/
+python3 /home/user/r2s/robot_descriptions/tools/gen_fabric_urdfs.py --sync-hdgp        # Fabrics IK URDF 7종
 ```
 
 Expected outputs:
@@ -198,7 +198,7 @@ generated/fabric/openarm_dg5f-m_bi_{right,left}/ openarm_dg5f-m-short_bi_{right,
 ### Generate one RL URDF
 
 ```bash
-python3 /home/user/rl_ws/urdf/tools/generate_rl_urdf.py openarm_dg5f-m_bi
+python3 /home/user/r2s/robot_descriptions/tools/generate_rl_urdf.py openarm_dg5f-m_bi
 ```
 
 Valid source names:
@@ -214,44 +214,44 @@ openarm_gripper_bi
 ### Validate the generator syntax
 
 ```bash
-python3 -m py_compile /home/user/rl_ws/urdf/tools/generate_rl_urdf.py
+python3 -m py_compile /home/user/r2s/robot_descriptions/tools/generate_rl_urdf.py
 ```
 
 ### Inspect action order
 
 ```bash
-sed -n '/^control_joint_order:/,/^kinematic_joint_order:/p'   /home/user/rl_ws/urdf/generated/rl/openarm_dg5f-m_bi_rl_manifest.yaml
+sed -n '/^control_joint_order:/,/^kinematic_joint_order:/p'   /home/user/r2s/robot_descriptions/generated/rl/openarm_dg5f-m_bi_rl_manifest.yaml
 ```
 
 ### Inspect full kinematic order
 
 ```bash
-sed -n '/^kinematic_joint_order:/,/^fixed_joint_order:/p'   /home/user/rl_ws/urdf/generated/rl/openarm_rh56f1_bi_rl_manifest.yaml
+sed -n '/^kinematic_joint_order:/,/^fixed_joint_order:/p'   /home/user/r2s/robot_descriptions/generated/rl/openarm_rh56f1_bi_rl_manifest.yaml
 ```
 
 ### Visualize the modular source xacro
 
 ```bash
-/home/user/rl_ws/urdf/scripts/run_openarm_modular_dual.sh
+/home/user/r2s/robot_descriptions/scripts/run_openarm_modular_dual.sh
 ```
 
 The script uses:
 
 ```text
-/home/user/rl_ws/urdf/launch/display_openarm_modular_dual.launch.py
+/home/user/r2s/robot_descriptions/launch/display_openarm_modular_dual.launch.py
 ```
 
 If `install/setup.bash` is missing, the helper builds packages from:
 
 ```text
-/home/user/rl_ws/urdf/vendor/openarm_description
-/home/user/rl_ws/urdf/vendor/delto_m_ros2/dg_description
+/home/user/r2s/robot_descriptions/vendor/openarm_description
+/home/user/r2s/robot_descriptions/vendor/delto_m_ros2/dg_description
 ```
 
 That launch file points to:
 
 ```text
-/home/user/rl_ws/urdf/assemblies/openarm_modular_dual.xacro
+/home/user/r2s/robot_descriptions/assemblies/openarm_modular_dual.xacro
 ```
 
 ### Real hardware bringup source path
@@ -259,13 +259,13 @@ That launch file points to:
 The real-hardware launch path is:
 
 ```text
-/home/user/rl_ws/urdf/launch/openarm_left_gripper_right_dg5_real.launch.py
+/home/user/r2s/robot_descriptions/launch/openarm_left_gripper_right_dg5_real.launch.py
 ```
 
 It uses:
 
 ```text
-/home/user/rl_ws/urdf/assemblies/openarm_left_gripper_bimanual_real.xacro
+/home/user/r2s/robot_descriptions/assemblies/openarm_left_gripper_bimanual_real.xacro
 ```
 
 ## RL Naming Scheme
@@ -433,11 +433,11 @@ Use `control_joint_order` for action vector indexing. Use `kinematic_joint_order
 Use one of:
 
 ```text
-/home/user/rl_ws/hdgp/assets/robot/openarm_dg5f-m_bi_rl/openarm_dg5f-m_bi_rl.usd
-/home/user/rl_ws/hdgp/assets/robot/openarm_dg5f-m-short_bi_rl/openarm_dg5f-m-short_bi_rl.usd
-/home/user/rl_ws/hdgp/assets/robot/openarm_dg5f-s_bi_rl/openarm_dg5f-s_bi_rl.usd
-/home/user/rl_ws/hdgp/assets/robot/openarm_rh56f1_bi_rl/openarm_rh56f1_bi_rl.usd
-/home/user/rl_ws/hdgp/assets/robot/openarm_gripper_bi_rl/openarm_gripper_bi_rl.usd
+/home/user/learning_ws/drl_ws/assets/robot/openarm_dg5f-m_bi_rl/openarm_dg5f-m_bi_rl.usd
+/home/user/learning_ws/drl_ws/assets/robot/openarm_dg5f-m-short_bi_rl/openarm_dg5f-m-short_bi_rl.usd
+/home/user/learning_ws/drl_ws/assets/robot/openarm_dg5f-s_bi_rl/openarm_dg5f-s_bi_rl.usd
+/home/user/learning_ws/drl_ws/assets/robot/openarm_rh56f1_bi_rl/openarm_rh56f1_bi_rl.usd
+/home/user/learning_ws/drl_ws/assets/robot/openarm_gripper_bi_rl/openarm_gripper_bi_rl.usd
 ```
 
 And always load the matching manifest (`<asset>_manifest.yaml` next to the USD, or
@@ -455,7 +455,7 @@ And always load the matching manifest (`<asset>_manifest.yaml` next to the USD, 
    asset interpenetrates at rest and must be fixed, not skipped.
 7. Verify the new manifest's `control_joint_order` matches the desired action vector.
 8. Build the USD headlessly (no GUI import):
-   `/home/user/rl_ws/IsaacLab/isaaclab.sh -p tools/build_usd.py <asset> [--sync-hdgp]`.
+   `/home/user/learning_ws/IsaacLab/isaaclab.sh -p tools/build_usd.py <asset> [--sync-hdgp]`.
    Import settings (convexDecomposition colliders, unmerged fixed joints, fixed
    base) are pinned in the script and contract-checked against the manifest.
 9. If Fabrics needs the robot, add a variant to `tools/gen_fabric_urdfs.py`

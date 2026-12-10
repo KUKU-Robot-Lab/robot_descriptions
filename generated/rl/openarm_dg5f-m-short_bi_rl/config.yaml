@@ -1,5 +1,5 @@
-asset_path: /home/user/rl_ws/urdf/generated/rl/openarm_dg5f-m-short_bi_rl.urdf
-usd_dir: /home/user/rl_ws/urdf/generated/rl/openarm_dg5f-m-short_bi_rl
+asset_path: /home/user/r2s/robot_descriptions/generated/rl/openarm_dg5f-m-short_bi_rl.urdf
+usd_dir: /home/user/r2s/robot_descriptions/generated/rl/openarm_dg5f-m-short_bi_rl
 usd_file_name: openarm_dg5f-m-short_bi_rl.usd
 force_usd_conversion: true
 make_instanceable: true

@@ -46,7 +46,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC_DIR = ROOT.parent / "hdgp" / "assets" / "robot" / "head_v1"   # 12.09: assets/simulation_setting/head_v1 에서 옮김
+SRC_DIR = ROOT.parent / "../learning_ws/drl_ws" / "assets" / "robot" / "head_v1"   # 12.09: assets/simulation_setting/head_v1 에서 옮김
 SRC_USDA = SRC_DIR / "usd" / "head_v1.usda"
 SRC_OBJ = SRC_DIR / "meshes" / "visual" / "head_v1.obj"
 DST_DIR = ROOT / "vendor" / "head_v1"

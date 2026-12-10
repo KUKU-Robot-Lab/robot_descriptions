@@ -57,7 +57,7 @@ Keep imported packages under `vendor/`. If a tool needs ROS package lookup, sour
 Regenerate them with:
 
 ```bash
-python3 /home/user/rl_ws/urdf/tools/generate_rl_urdf.py
+python3 /home/user/r2s/robot_descriptions/tools/generate_rl_urdf.py
 ```
 
 RL asset origin note: the RL URDF origin sits at the mount plate TOP (vendor

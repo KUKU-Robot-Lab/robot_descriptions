@@ -5,13 +5,13 @@
     <visual name="openarm_body_link0_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/generated/rl/meshes/body_link0_visual_cut.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/generated/rl/meshes/body_link0_visual_cut.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_body_link0_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/generated/rl/meshes/body_link0_symp_cut.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/generated/rl/meshes/body_link0_symp_cut.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -24,13 +24,13 @@
     <visual name="openarm_right_link0_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link0_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -43,13 +43,13 @@
     <visual name="openarm_right_link1_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link1_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -62,13 +62,13 @@
     <visual name="openarm_right_link2_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0301 0.0 -0.1225" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link2.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link2.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link2_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0301 0.0 -0.1225" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link2_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link2_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -81,13 +81,13 @@
     <visual name="openarm_right_link3_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.18875" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link3.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link3.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link3_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.18875" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link3_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link3_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -100,13 +100,13 @@
     <visual name="openarm_right_link4_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0315 -0.3425" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link4.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link4.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link4_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0315 -0.3425" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link4_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link4_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -119,13 +119,13 @@
     <visual name="openarm_right_link5_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.438" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link5.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link5.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link5_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.438" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link5_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link5_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -138,13 +138,13 @@
     <visual name="openarm_right_link6_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0375 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link6.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link6.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link6_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0375 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link6_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link6_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -157,13 +157,13 @@
     <visual name="openarm_right_link7_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link7_without_mat2_mat3_components00_03.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link7_without_mat2_mat3_components00_03.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link7_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/generated/rl/meshes/link7_flange_cut.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/generated/rl/meshes/link7_flange_cut.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -181,7 +181,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/delto_m_ros2/dg_description/meshes/dg5f_right/visual/rl_dg_mount.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/delto_m_ros2/dg_description/meshes/dg5f_right/visual/rl_dg_mount.dae" />
       </geometry>
     </visual>
   </link>
@@ -194,13 +194,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_mount.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_mount.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_mount.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_mount.STL" />
       </geometry>
     </collision>
   </link>
@@ -213,13 +213,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_base.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_base.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_base.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_base.STL" />
       </geometry>
     </collision>
   </link>
@@ -234,13 +234,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -253,13 +253,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -272,13 +272,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -291,13 +291,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -310,13 +310,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_1_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -329,13 +329,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -348,13 +348,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -367,13 +367,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -386,13 +386,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -405,13 +405,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_2_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -424,13 +424,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -443,13 +443,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -462,13 +462,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -481,13 +481,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -500,13 +500,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_3_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -519,13 +519,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -538,13 +538,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -557,13 +557,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -576,13 +576,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -595,13 +595,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_4_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -614,13 +614,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -633,13 +633,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -652,13 +652,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -671,13 +671,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -690,13 +690,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_right/link_5_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -704,13 +704,13 @@
     <visual name="openarm_left_link0_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link0_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -723,13 +723,13 @@
     <visual name="openarm_left_link1_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link1_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -742,13 +742,13 @@
     <visual name="openarm_left_link2_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0301 0.0 -0.1225" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link2.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link2.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link2_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0301 0.0 -0.1225" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link2_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link2_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -761,13 +761,13 @@
     <visual name="openarm_left_link3_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.18875" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link3.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link3.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link3_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.18875" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link3_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link3_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -780,13 +780,13 @@
     <visual name="openarm_left_link4_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0315 -0.3425" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link4.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link4.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link4_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0315 -0.3425" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link4_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link4_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -799,13 +799,13 @@
     <visual name="openarm_left_link5_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.438" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link5.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link5.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link5_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.438" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link5_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link5_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -818,13 +818,13 @@
     <visual name="openarm_left_link6_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0375 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link6.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link6.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link6_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0375 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link6_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link6_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -837,13 +837,13 @@
     <visual name="openarm_left_link7_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link7_without_mat2_mat3_components00_03.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link7_without_mat2_mat3_components00_03.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link7_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/generated/rl/meshes/link7_flange_cut.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/generated/rl/meshes/link7_flange_cut.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -861,7 +861,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/delto_m_ros2/dg_description/meshes/dg5f_left/visual/ll_dg_mount.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/delto_m_ros2/dg_description/meshes/dg5f_left/visual/ll_dg_mount.dae" />
       </geometry>
     </visual>
   </link>
@@ -874,13 +874,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_mount.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_mount.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_mount.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_mount.STL" />
       </geometry>
     </collision>
   </link>
@@ -893,13 +893,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_base.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_base.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_base.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_base.STL" />
       </geometry>
     </collision>
   </link>
@@ -914,13 +914,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -933,13 +933,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -952,13 +952,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -971,13 +971,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -990,13 +990,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_1_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -1009,13 +1009,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1028,13 +1028,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -1047,13 +1047,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -1066,13 +1066,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -1085,13 +1085,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_2_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -1104,13 +1104,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1123,13 +1123,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -1142,13 +1142,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -1161,13 +1161,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -1180,13 +1180,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_3_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -1199,13 +1199,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1218,13 +1218,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -1237,13 +1237,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -1256,13 +1256,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -1275,13 +1275,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_4_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -1294,13 +1294,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_1.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_1.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1313,13 +1313,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_2.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_2.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -1332,13 +1332,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_3.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_3.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -1351,13 +1351,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_4.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_4.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_4.STL" />
       </geometry>
     </collision>
   </link>
@@ -1370,13 +1370,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_tip.dae" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_tip.dae" />
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/tesollo_model/dg5fs/meshes/dg5fs_left/link_5_tip.STL" />
       </geometry>
     </collision>
   </link>
@@ -1389,13 +1389,13 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/visual/head_base.obj" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/visual/head_base.obj" scale="1 1 1" />
       </geometry>
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/collision/head_base.stl" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/collision/head_base.stl" scale="1 1 1" />
       </geometry>
     </collision>
   </link>
@@ -1408,13 +1408,13 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/visual/head_mid.obj" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/visual/head_mid.obj" scale="1 1 1" />
       </geometry>
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/collision/head_mid.stl" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/collision/head_mid.stl" scale="1 1 1" />
       </geometry>
     </collision>
   </link>
@@ -1427,13 +1427,13 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/visual/head_camera.obj" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/visual/head_camera.obj" scale="1 1 1" />
       </geometry>
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/collision/head_camera.stl" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/collision/head_camera.stl" scale="1 1 1" />
       </geometry>
     </collision>
   </link>

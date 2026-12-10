@@ -53,7 +53,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RL_DIR = ROOT / "generated" / "rl"
 TEMPLATE_DIR = ROOT / "eef" / "fabric_templates"
 OUT_DIR = ROOT / "generated" / "fabric"
-HDGP_FABRIC_DIR = ROOT.parent / "hdgp" / "source" / "FABRICS" / "src" / "fabrics_sim" / "models" / "robots" / "urdf"
+HDGP_FABRIC_DIR = ROOT.parent / "../learning_ws/drl_ws" / "source" / "FABRICS" / "src" / "fabrics_sim" / "models" / "robots" / "urdf"
 
 FINGERS = ("thumb", "index", "middle", "ring", "pinky")
 FK_TOLERANCE_M = 2e-4
@@ -652,7 +652,7 @@ def main(argv: list[str]) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("names", nargs="*", help="Variants to generate (default: all).")
     parser.add_argument("--sync-hdgp", action="store_true",
-                        help="Copy outputs into hdgp/source/FABRICS/.../urdf/<name>/.")
+                        help="Copy outputs into learning_ws/drl_ws/source/FABRICS/.../urdf/<name>/.")
     args = parser.parse_args(argv)
 
     invalid = [n for n in args.names if n not in VARIANTS]

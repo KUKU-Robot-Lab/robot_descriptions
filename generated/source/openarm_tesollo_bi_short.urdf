@@ -1186,13 +1186,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/dg5f_m_short_adaptor/meshes/visual/dg5f_m_short_adaptor.dae" scale="0.001 0.001 0.001"/>
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/dg5f_m_short_adaptor/meshes/visual/dg5f_m_short_adaptor.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/dg5f_m_short_adaptor/meshes/collision/dg5f_m_short_adaptor.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/dg5f_m_short_adaptor/meshes/collision/dg5f_m_short_adaptor.stl" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
@@ -1887,13 +1887,13 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/dg5f_m_short_adaptor/meshes/visual/dg5f_m_short_adaptor.dae" scale="0.001 0.001 0.001"/>
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/dg5f_m_short_adaptor/meshes/visual/dg5f_m_short_adaptor.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/dg5f_m_short_adaptor/meshes/collision/dg5f_m_short_adaptor.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/dg5f_m_short_adaptor/meshes/collision/dg5f_m_short_adaptor.stl" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>

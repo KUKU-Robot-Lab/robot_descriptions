@@ -13,7 +13,7 @@ training configuration - the cloner replicates identical flags.
 
 Run per asset/mode (see the loop in the docstring of tools/build_usd.py):
 
-    /home/user/rl_ws/IsaacLab/isaaclab.sh -p tools/probe_zero_action.py \
+    /home/user/learning_ws/IsaacLab/isaaclab.sh -p tools/probe_zero_action.py \
         --asset openarm_tesollo_bi_s_rl --self-collision on [--steps 200]
 
 Prints one line:  RESULT <asset> selfcol=<on|off> max_drift=<rad> joint=<name>

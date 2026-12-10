@@ -13,9 +13,9 @@
 ### Task 1: Add Canonical RL URDF Generator
 
 **Files:**
-- Create: `/home/user/rl_ws/urdf/tools/generate_rl_urdf.py`
-- Output: `/home/user/rl_ws/urdf/generated/rl/*_rl.urdf`
-- Output: `/home/user/rl_ws/urdf/generated/rl/*_rl_manifest.yaml`
+- Create: `/home/user/r2s/robot_descriptions/tools/generate_rl_urdf.py`
+- Output: `/home/user/r2s/robot_descriptions/generated/rl/*_rl.urdf`
+- Output: `/home/user/r2s/robot_descriptions/generated/rl/*_rl_manifest.yaml`
 
 - [x] **Step 1: Implement XML renaming without changing source URDFs**
 
@@ -32,25 +32,25 @@ The generator maps OpenArm body/base/arm names, Tesollo hand names, RH56F1 hand 
 ### Task 2: Validate Outputs
 
 **Files:**
-- Read: `/home/user/rl_ws/urdf/generated/rl/*_rl.urdf`
-- Read: `/home/user/rl_ws/urdf/generated/rl/*_rl_manifest.yaml`
+- Read: `/home/user/r2s/robot_descriptions/generated/rl/*_rl.urdf`
+- Read: `/home/user/r2s/robot_descriptions/generated/rl/*_rl_manifest.yaml`
 
 - [ ] **Step 1: Run generator**
 
-Run: `python3 /home/user/rl_ws/urdf/tools/generate_rl_urdf.py`
+Run: `python3 /home/user/r2s/robot_descriptions/tools/generate_rl_urdf.py`
 
 Expected: three RL URDFs and three manifests are generated.
 
 - [ ] **Step 2: Validate uniqueness and references**
 
-Run: `python3 /home/user/rl_ws/urdf/tools/generate_rl_urdf.py` again.
+Run: `python3 /home/user/r2s/robot_descriptions/tools/generate_rl_urdf.py` again.
 
 Expected: no duplicate link/joint names, no missing parent/child links, no fixed or mimic joints in `control_joint_order`.
 
 ### Task 3: Document Folder Classification
 
 **Files:**
-- Create: `/home/user/rl_ws/urdf/URDF_LAYOUT.md`
+- Create: `/home/user/r2s/robot_descriptions/URDF_LAYOUT.md`
 
 - [ ] **Step 1: Document current categories**
 

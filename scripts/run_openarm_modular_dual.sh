@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -eo pipefail
 
-ROOT_DIR="/home/user/rl_ws"
+ROOT_DIR="/home/user/learning_ws"
 WS_DIR="${ROOT_DIR}/urdf"
 ROS_SETUP="/opt/ros/humble/setup.bash"
 INSTALL_SETUP="${WS_DIR}/install/setup.bash"

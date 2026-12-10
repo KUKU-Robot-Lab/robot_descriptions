@@ -1,7 +1,7 @@
 # Portable physics configuration for the openarm D435i pan/tilt head.
 # 2-DOF articulation: everything except the two XC330 motor axes is merged into
 # rigid links. Values are baked into the .usda files; this file is the
-# human-readable source of truth. Source: Fusion 360 "head v5" (rl_ws/d435i).
+# human-readable source of truth. Source: Fusion 360 "head v5" (learning_ws/d435i).
 units:
   length: meter            # USD metersPerUnit = 1
   up_axis: Z

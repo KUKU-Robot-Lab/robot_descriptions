@@ -53,7 +53,7 @@ every mesh collider must carry the required collision approximation.
 
 Run (Isaac environment required):
 
-    /home/user/rl_ws/IsaacLab/isaaclab.sh -p tools/build_usd.py [asset...] \
+    /home/user/learning_ws/IsaacLab/isaaclab.sh -p tools/build_usd.py [asset...] \
         [--sync-hdgp]
 
 Note: apps/isaaclab.python.kit pins isaacsim.asset.importer.urdf (2.4.31);
@@ -93,7 +93,7 @@ from pxr import Gf, PhysicsSchemaTools, PhysxSchema, Sdf, Usd, UsdGeom, UsdPhysi
 
 ROOT = Path(__file__).resolve().parents[1]
 RL_DIR = ROOT / "generated" / "rl"
-HDGP_ROBOT_DIR = ROOT.parent / "hdgp" / "assets" / "robot"
+HDGP_ROBOT_DIR = ROOT.parent / "../learning_ws/drl_ws" / "assets" / "robot"
 _RGB_FRAME: dict[str, str] = {}
 
 # ★2026-09-05 (user): the head must come from the Fusion USD itself, not from the
@@ -102,7 +102,7 @@ _RGB_FRAME: dict[str, str] = {}
 #   orientation) that the importer cannot reproduce. The URDF import still defines
 #   the head links/joints/masses (kinematics, control); graft_head_v1() then swaps
 #   each head link's imported visuals+collisions for a reference to head_v1.usda.
-HEAD_V1_USD = ROOT.parent / "hdgp" / "assets" / "robot" / "head_v1" / "usd" / "head_v1.usda"   # 12.09: assets/simulation_setting/head_v1 에서 옮김
+HEAD_V1_USD = ROOT.parent / "../learning_ws/drl_ws" / "assets" / "robot" / "head_v1" / "usd" / "head_v1.usda"   # 12.09: assets/simulation_setting/head_v1 에서 옮김
 HEAD_V1_DATA = ROOT / "vendor" / "head_v1" / "head_data.json"
 HEAD_V1_ROOT_PRIM = "/HeadV1"
 HEAD_V1_LINKS = ("base_link", "pan_link", "tilt_link", "camera_link")
@@ -570,7 +570,7 @@ def graft_head_v1(usd_path: Path, asset: str) -> None:
 def relativize_head_reference(usd_path: Path, asset: str) -> int:
     """head_v1 참조를 **hdgp 배치 기준 상대경로**로 다시 쓴다. convert() 의 마지막 단계.
 
-    ★2026-09-09. 여태 이 참조에 빌드 머신의 절대경로(`/home/user/rl_ws/...`)가 박혀
+    ★2026-09-09. 여태 이 참조에 빌드 머신의 절대경로(`/home/user/learning_ws/...`)가 박혀
       학습 서버(`/home/oem/...`)에서 열리지 않았다. 자산은 USD 만 배포되는데 참조 대상
       head_v1 은 **서버에도 존재한다** — 경로만 틀렸다. 치명적이지 않아 경고로만 남았고
       (팔·손 물리엔 안 닿는다) env 하나당 3줄씩 나온다: 4096 env 에 12,288줄,

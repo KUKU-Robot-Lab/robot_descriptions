@@ -4,7 +4,7 @@
   <link name="link7_mat_0_007_only">
     <visual>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/openarm_description/meshes/arm/v10/visual/link7_mat_0_007_only.dae" scale="0.001 0.001 0.001"/>
+        <mesh filename="file:///home/user/r2s/robot_descriptions/openarm_description/meshes/arm/v10/visual/link7_mat_0_007_only.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </visual>
   </link>
@@ -16,7 +16,7 @@
   <link name="link7_mat_1_007_only">
     <visual>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/openarm_description/meshes/arm/v10/visual/link7_mat_1_007_only.dae" scale="0.001 0.001 0.001"/>
+        <mesh filename="file:///home/user/r2s/robot_descriptions/openarm_description/meshes/arm/v10/visual/link7_mat_1_007_only.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </visual>
   </link>
@@ -28,7 +28,7 @@
   <link name="link7_mat_2_005_only">
     <visual>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/openarm_description/meshes/arm/v10/visual/link7_mat_2_005_only.dae" scale="0.001 0.001 0.001"/>
+        <mesh filename="file:///home/user/r2s/robot_descriptions/openarm_description/meshes/arm/v10/visual/link7_mat_2_005_only.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </visual>
   </link>
@@ -40,7 +40,7 @@
   <link name="link7_mat_3_001_only">
     <visual>
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/openarm_description/meshes/arm/v10/visual/link7_mat_3_001_only.dae" scale="0.001 0.001 0.001"/>
+        <mesh filename="file:///home/user/r2s/robot_descriptions/openarm_description/meshes/arm/v10/visual/link7_mat_3_001_only.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </visual>
   </link>

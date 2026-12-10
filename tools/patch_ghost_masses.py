@@ -20,9 +20,9 @@
 
 실행 (Isaac 환경 필요 — pxr 은 앱 기동 후에만 import 된다):
 
-    /home/user/rl_ws/IsaacLab/isaaclab.sh -p tools/patch_ghost_masses.py \\
-        --usd /home/user/rl_ws/hdgp/assets/robot/openarm_tesollo_sensor_rl_lgrip/openarm_tesollo_sensor_rl.usd \\
-        --urdf /home/user/rl_ws/urdf/generated/rl/openarm_tesollo_sensor_rl.urdf \\
+    /home/user/learning_ws/IsaacLab/isaaclab.sh -p tools/patch_ghost_masses.py \\
+        --usd /home/user/learning_ws/drl_ws/assets/robot/openarm_tesollo_sensor_rl_lgrip/openarm_tesollo_sensor_rl.usd \\
+        --urdf /home/user/r2s/robot_descriptions/generated/rl/openarm_tesollo_sensor_rl.urdf \\
         [--dry-run]
 
 `--dry-run` 이면 무엇을 바꿀지만 출력하고 저장하지 않는다.

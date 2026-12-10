@@ -11,13 +11,13 @@
     <visual name="openarm_body_link0_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/generated/rl/meshes/body_link0_visual_cut_nohousing_top730.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/generated/rl/meshes/body_link0_visual_cut_nohousing_top730.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_body_link0_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/generated/rl/meshes/body_link0_symp_cut_nohousing_top730.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/generated/rl/meshes/body_link0_symp_cut_nohousing_top730.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -30,13 +30,13 @@
     <visual name="openarm_right_link0_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link0_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -49,13 +49,13 @@
     <visual name="openarm_right_link1_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link1_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -68,13 +68,13 @@
     <visual name="openarm_right_link2_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0301 0.0 -0.1225" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link2.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link2.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link2_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0301 0.0 -0.1225" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link2_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link2_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -87,13 +87,13 @@
     <visual name="openarm_right_link3_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.18875" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link3.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link3.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link3_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.18875" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link3_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link3_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -106,13 +106,13 @@
     <visual name="openarm_right_link4_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0315 -0.3425" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link4.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link4.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link4_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0315 -0.3425" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link4_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link4_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -125,13 +125,13 @@
     <visual name="openarm_right_link5_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.438" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link5.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link5.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link5_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.438" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link5_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link5_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -144,13 +144,13 @@
     <visual name="openarm_right_link6_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0375 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link6.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link6.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link6_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0375 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link6_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link6_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -163,13 +163,13 @@
     <visual name="openarm_right_link7_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link7_without_mat2_mat3_components00_03.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link7_without_mat2_mat3_components00_03.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_right_link7_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/generated/rl/meshes/link7_flange_cut.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/generated/rl/meshes/link7_flange_cut.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -187,7 +187,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/base_link.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/base_link.STL" />
       </geometry>
       <material name="">
         <color rgba="1 1 1 1" />
@@ -196,7 +196,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/base_link.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/base_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -209,7 +209,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/plam_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/plam_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
@@ -218,7 +218,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/plam_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/plam_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -231,7 +231,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/plam_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/plam_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -240,7 +240,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/plam_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/plam_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -253,7 +253,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/plam_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/plam_3.STL" />
       </geometry>
       <material name="">
         <color rgba="1 1 1 1" />
@@ -262,7 +262,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/plam_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/plam_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -275,7 +275,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/plam_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/plam_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
@@ -284,7 +284,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/plam_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/plam_force_sensor.STL" />
       </geometry>
     </collision>
   </link>
@@ -297,7 +297,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_thumb_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_thumb_1.STL" />
       </geometry>
       <material name="">
         <color rgba="1 1 1 1" />
@@ -306,7 +306,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_thumb_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_thumb_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -319,7 +319,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_thumb_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_thumb_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -328,7 +328,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_thumb_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_thumb_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -341,7 +341,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_thumb_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_thumb_3.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -350,7 +350,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_thumb_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_thumb_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -363,7 +363,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_thumb_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_thumb_4.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -374,7 +374,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/thumb_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/thumb_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -383,7 +383,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/thumb_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/thumb_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -396,7 +396,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/thumb_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/thumb_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -417,7 +417,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_index_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_index_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -426,7 +426,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_index_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_index_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -439,7 +439,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_index_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_index_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -450,7 +450,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/index_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/index_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -459,7 +459,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/index_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/index_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -472,7 +472,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/index_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/index_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -493,7 +493,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_middle_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_middle_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -502,7 +502,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_middle_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_middle_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -515,7 +515,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_middle_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_middle_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -526,7 +526,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/middle_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/middle_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -535,7 +535,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/middle_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/middle_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -548,7 +548,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/middle_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/middle_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -569,7 +569,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_ring_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_ring_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -578,7 +578,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_ring_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_ring_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -591,7 +591,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_ring_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_ring_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -602,7 +602,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/ring_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/ring_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -611,7 +611,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/ring_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/ring_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -624,7 +624,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/ring_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/ring_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -645,7 +645,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_little_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_little_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -654,7 +654,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_little_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_little_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -667,7 +667,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/right_little_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/right_little_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -678,7 +678,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/little_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/little_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -687,7 +687,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/little_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/little_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -700,7 +700,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_R/meshes/little_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_R/meshes/little_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -716,13 +716,13 @@
     <visual name="openarm_left_link0_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link0_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -735,13 +735,13 @@
     <visual name="openarm_left_link1_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link1_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -754,13 +754,13 @@
     <visual name="openarm_left_link2_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0301 0.0 -0.1225" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link2.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link2.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link2_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0301 0.0 -0.1225" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link2_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link2_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -773,13 +773,13 @@
     <visual name="openarm_left_link3_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.18875" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link3.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link3.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link3_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.18875" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link3_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link3_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -792,13 +792,13 @@
     <visual name="openarm_left_link4_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0315 -0.3425" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link4.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link4.dae" scale="0.001 0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link4_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0315 -0.3425" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link4_symp.stl" scale="0.001 0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link4_symp.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -811,13 +811,13 @@
     <visual name="openarm_left_link5_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.438" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link5.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link5.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link5_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0 -0.0 -0.438" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link5_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link5_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -830,13 +830,13 @@
     <visual name="openarm_left_link6_visual">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0375 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link6.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link6.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link6_collision">
       <origin rpy="0.0 0.0 0.0" xyz="-0.0375 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/collision/link6_symp.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/collision/link6_symp.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -849,13 +849,13 @@
     <visual name="openarm_left_link7_visual">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/openarm_description/meshes/arm/v10/visual/link7_without_mat2_mat3_components00_03.dae" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/openarm_description/meshes/arm/v10/visual/link7_without_mat2_mat3_components00_03.dae" scale="0.001 -0.001 0.001" />
       </geometry>
     </visual>
     <collision name="openarm_left_link7_collision">
       <origin rpy="0.0 0.0 0.0" xyz="0.0 -0.0 -0.5585" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/generated/rl/meshes/link7_flange_cut.stl" scale="0.001 -0.001 0.001" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/generated/rl/meshes/link7_flange_cut.stl" scale="0.001 -0.001 0.001" />
       </geometry>
     </collision>
     <inertial>
@@ -873,7 +873,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/base_link.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/base_link.STL" />
       </geometry>
       <material name="">
         <color rgba="1 1 1 1" />
@@ -882,7 +882,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/base_link.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/base_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -895,7 +895,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/plam_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/plam_1.STL" />
       </geometry>
       <material name="">
         <color rgba="1 1 1 1" />
@@ -904,7 +904,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/plam_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/plam_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -917,7 +917,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/plam_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/plam_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -926,7 +926,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/plam_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/plam_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -939,7 +939,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/plam_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/plam_3.STL" />
       </geometry>
       <material name="">
         <color rgba="1 1 1 1" />
@@ -948,7 +948,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/plam_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/plam_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -961,7 +961,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/plam_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/plam_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -970,7 +970,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/plam_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/plam_force_sensor.STL" />
       </geometry>
     </collision>
   </link>
@@ -983,7 +983,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_thumb_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_thumb_1.STL" />
       </geometry>
       <material name="">
         <color rgba="1 1 1 1" />
@@ -992,7 +992,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_thumb_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_thumb_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1005,7 +1005,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_thumb_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_thumb_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1014,7 +1014,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_thumb_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_thumb_2.STL" />
       </geometry>
     </collision>
   </link>
@@ -1027,7 +1027,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_thumb_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_thumb_3.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1036,7 +1036,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_thumb_3.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_thumb_3.STL" />
       </geometry>
     </collision>
   </link>
@@ -1049,7 +1049,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_thumb_4.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_thumb_4.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1060,7 +1060,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/thumb_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/thumb_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1069,7 +1069,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/thumb_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/thumb_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -1082,7 +1082,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/thumb_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/thumb_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1103,7 +1103,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_index_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_index_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1112,7 +1112,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_index_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_index_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1125,7 +1125,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_index_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_index_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1136,7 +1136,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/index_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/index_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1145,7 +1145,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/index_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/index_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -1158,7 +1158,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/index_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/index_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1179,7 +1179,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_middle_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_middle_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1188,7 +1188,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_middle_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_middle_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1201,7 +1201,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_middle_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_middle_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1212,7 +1212,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/middle_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/middle_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1221,7 +1221,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/middle_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/middle_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -1234,7 +1234,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/middle_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/middle_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1255,7 +1255,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_ring_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_ring_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1264,7 +1264,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_ring_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_ring_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1277,7 +1277,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_ring_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_ring_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1288,7 +1288,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/ring_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/ring_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1297,7 +1297,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/ring_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/ring_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -1310,7 +1310,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/ring_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/ring_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1331,7 +1331,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_little_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_little_1.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1340,7 +1340,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_little_1.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_little_1.STL" />
       </geometry>
     </collision>
   </link>
@@ -1353,7 +1353,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/left_little_2.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/left_little_2.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1364,7 +1364,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/little_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/little_force_sensor.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1373,7 +1373,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/little_force_sensor.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/little_force_sensor.STL" />
       </geometry>
     </collision>
     <inertial>
@@ -1386,7 +1386,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/RH56F1/RH56F1_L/meshes/little_tip.STL" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/RH56F1/RH56F1_L/meshes/little_tip.STL" />
       </geometry>
       <material name="">
         <color rgba="0.25 0.25 0.25 1" />
@@ -1407,13 +1407,13 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/visual/head_base.obj" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/visual/head_base.obj" scale="1 1 1" />
       </geometry>
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/collision/head_base.stl" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/collision/head_base.stl" scale="1 1 1" />
       </geometry>
     </collision>
   </link>
@@ -1426,13 +1426,13 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/visual/head_mid.obj" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/visual/head_mid.obj" scale="1 1 1" />
       </geometry>
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/collision/head_mid.stl" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/collision/head_mid.stl" scale="1 1 1" />
       </geometry>
     </collision>
   </link>
@@ -1445,13 +1445,13 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/visual/head_camera.obj" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/visual/head_camera.obj" scale="1 1 1" />
       </geometry>
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/user/rl_ws/urdf/vendor/head_v1/meshes/collision/head_camera.stl" scale="1 1 1" />
+        <mesh filename="file:///home/user/r2s/robot_descriptions/vendor/head_v1/meshes/collision/head_camera.stl" scale="1 1 1" />
       </geometry>
     </collision>
   </link>

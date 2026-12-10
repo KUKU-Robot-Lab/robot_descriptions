@@ -8,7 +8,7 @@ from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
 
-WORKSPACE_DIR = "/home/user/rl_ws"
+WORKSPACE_DIR = "/home/user/learning_ws"
 DEFAULT_XACRO_PATH = os.path.join(WORKSPACE_DIR, "urdf", "assemblies", "openarm_modular_dual.xacro")
 RVIZ_CONFIG_PATH = os.path.join(
     WORKSPACE_DIR, "urdf", "vendor", "openarm_description", "rviz", "bimanual.rviz"

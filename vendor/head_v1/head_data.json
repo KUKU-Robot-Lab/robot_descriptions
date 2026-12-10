@@ -1,7 +1,7 @@
 {
   "source": {
-    "usda": "/home/user/rl_ws/hdgp/assets/robot/head_v1/usd/head_v1.usda",
-    "obj": "/home/user/rl_ws/hdgp/assets/robot/head_v1/meshes/visual/head_v1.obj"
+    "usda": "/home/user/learning_ws/drl_ws/assets/robot/head_v1/usd/head_v1.usda",
+    "obj": "/home/user/learning_ws/drl_ws/assets/robot/head_v1/meshes/visual/head_v1.obj"
   },
   "pan_axis_point_m": [
     0.0225,
