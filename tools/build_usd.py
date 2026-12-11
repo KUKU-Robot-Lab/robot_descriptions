@@ -301,6 +301,8 @@ class AssetBuild:
     hand_drive: str
     gain_sources: tuple[GainSource | FixedGains, ...]
     mimic_natural_frequency: float = MIMIC_NATURAL_FREQUENCY
+    # False for robots without the OpenArm head_v1 (no graft, no rgb_lens_usd_frame).
+    head_v1: bool = True
 
 
 # ★Every asset must be listed - an unlisted asset is a build error, not a
@@ -340,6 +342,10 @@ ASSET_BUILDS: dict[str, AssetBuild] = {
     # finger_joint1) -> PhysX mimic; only *_hj_gripper_1 is commandable.
     "openarm_gripper_bi_rl": AssetBuild(
         hand_drive="mimic", gain_sources=(ARM_DRIVER_GAINS, GRIPPER_DRIVER_GAINS)),
+    # RB5-850E + EOS R5 camera rig (Digital Twin, 2026-12-11 draft): no mimic, no head_v1.
+    # No vendor PD exists (rbpodo commands the Rainbow controller), so every arm joint keeps
+    # the DRIVE_STIFFNESS/DRIVE_DAMPING fallback until hdgp's actuator cfg overrides it.
+    "rb5-850e_r5cam_rl": AssetBuild(hand_drive="direct", gain_sources=(), head_v1=False),
 }
 
 
@@ -464,7 +470,8 @@ def convert(asset: str) -> Path:
         )
     usd_path = Path(UrdfConverter(converter_cfg).usd_path)
     bake_mirrored_scales(out_dir, asset)
-    graft_head_v1(usd_path, asset)
+    if ASSET_BUILDS[asset].head_v1:
+        graft_head_v1(usd_path, asset)
     if hull_links:
         override_link_approximation(usd_path, asset, hull_links, "convexHull")
     if decomp_links:
@@ -473,10 +480,11 @@ def convert(asset: str) -> Path:
     baked = bake_decomposition_hulls(usd_path, asset, decomp_links, decomp_params) if decomp_links else {}
     verify_colliders_on_gprims(usd_path, asset)
     verify_no_mirrored_xforms(usd_path, asset)
-    rgb_frame = (manifest.get("camera_view_frame") or {}).get("rgb_lens_usd_frame")
-    if not rgb_frame:
-        raise SystemExit(f"[{asset}] manifest camera_view_frame has no rgb_lens_usd_frame - regenerate the URDF")
-    _RGB_FRAME[asset] = rgb_frame
+    if ASSET_BUILDS[asset].head_v1:
+        rgb_frame = (manifest.get("camera_view_frame") or {}).get("rgb_lens_usd_frame")
+        if not rgb_frame:
+            raise SystemExit(f"[{asset}] manifest camera_view_frame has no rgb_lens_usd_frame - regenerate the URDF")
+        _RGB_FRAME[asset] = rgb_frame
     # ★head 검증은 sync 후로 옮겼다 — 참조가 상대경로라 hdgp 배치에서만 해석된다.
     # decomposition links now carry the baked PhysX hulls (convexHull meshes); their recipe is
     # checked on the hulls' provenance by verify_baked_hulls.
@@ -494,7 +502,8 @@ def convert(asset: str) -> Path:
     for source in (urdf_path, manifest_path):
         shutil.copyfile(source, out_dir / source.name)
     # ★반드시 **마지막** — 이 뒤로는 head 참조가 빌드 디렉터리에서 해석되지 않는다.
-    relativize_head_reference(usd_path, asset)
+    if ASSET_BUILDS[asset].head_v1:
+        relativize_head_reference(usd_path, asset)
     return usd_path
 
 
@@ -1430,10 +1439,11 @@ def main() -> int:
         if args_cli.sync_hdgp:
             sync_hdgp(asset, usd_path)
             _trace(f"[{asset}] synced")
-            # head_v1 참조는 hdgp 배치 기준 상대경로라 **여기서만** 해석된다.
-            verify_head_v1_graft(HDGP_ROBOT_DIR / asset / f"{asset}.usd", asset, _RGB_FRAME[asset])
-            _trace(f"[{asset}] head_v1 graft verified (synced copy)")
-        else:
+            if ASSET_BUILDS[asset].head_v1:
+                # head_v1 참조는 hdgp 배치 기준 상대경로라 **여기서만** 해석된다.
+                verify_head_v1_graft(HDGP_ROBOT_DIR / asset / f"{asset}.usd", asset, _RGB_FRAME[asset])
+                _trace(f"[{asset}] head_v1 graft verified (synced copy)")
+        elif ASSET_BUILDS[asset].head_v1:
             raise SystemExit(
                 f"[{asset}] --sync-hdgp 없이 빌드하면 head_v1 참조(상대경로)를 검증할 수 없다 — "
                 "빌드는 끝났지만 검증되지 않은 자산이다. --sync-hdgp 로 다시 돌릴 것.")

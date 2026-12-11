@@ -9,6 +9,8 @@ This workspace contains imported robot packages, local composition files, genera
 - `vendor/RH56F1/` - RH56F1 left/right source hand descriptions, meshes, and reference documents.
 - `vendor/openarm_real/` - Real OpenArm CAN/ROS2 hardware stack.
 - `vendor/tesollo_model/` - Latest Tesollo model release (from `repo/tesollo/tesollo_model`). `dg5fs/` provides DG5F-S URDFs and meshes (20-DOF + 15-DOF variants; vendor `usd/`/`images/` are not mirrored here).
+- `vendor/rainbow_rb5_850e/` - Rainbow Robotics RB5-850E URDF + meshes (from `RainbowRobotics/rbpodo_ros2`, Apache-2.0). Joint limits edited to the official spec, see its README.
+- `vendor/studiolab_camera_mount/` - StudioLab tool flange + lens bracket STL (from the user STEP files) and a photo-estimated RF24-105mm F2.8 lens OBJ (임시 형상).
 
 Keep imported packages under `vendor/`. If a tool needs ROS package lookup, source `install/setup.bash` or rebuild with the base paths under `vendor/`.
 
@@ -37,6 +39,7 @@ Keep imported packages under `vendor/`. If a tool needs ROS package lookup, sour
 
 ## Generated RL Assets (2026-09-05 line-up)
 
+- `generated/rl/rb5-850e_r5cam_rl.urdf` + `_manifest.yaml` (RB5-850E + tool flange + lens bracket + EOS R5 / RF24-105mm F2.8 / PZ-E2, StudioLab digital twin; written by `tools/gen_rb5_r5cam_rl.py`, not by `generate_rl_urdf.py`; details in `docs/rb5-850e_r5cam_rl.md`)
 - `generated/rl/openarm_dg5f-m_bi_rl.urdf` + `_manifest.yaml` (DG5F both hands, source `openarm_tesollo_bi`)
 - `generated/rl/openarm_dg5f-m-short_bi_rl.urdf` + `_manifest.yaml` (DG5F with the short
   mount/base: identical finger chain and joint names to the DG5F asset — `control_joint_order`,
