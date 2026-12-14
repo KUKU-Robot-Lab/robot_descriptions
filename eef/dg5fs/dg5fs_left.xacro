@@ -9,23 +9,23 @@
   </joint>
   <link name="ll_dg_mount">
     <inertial>
-      <origin xyz="6.4721E-09 2.1674E-05 0.0049997" rpy="0 0 0" />
-      <mass value="0.05" />
-      <inertia ixx="1.0999E-05" ixy="-2.1734E-12" ixz="-1.2441E-12" iyy="1.1018E-05" iyz="-4.0435E-09" izz="2.0531E-05" />
+      <origin xyz="0 0 0.0059723" rpy="0 0 0" />
+      <mass value="0.0702" />
+      <inertia ixx="2.0272E-05" ixy="0" ixz="0" iyy="2.1356E-05" iyz="0" izz="3.9934E-05" />
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="package://dg_description/meshes/dg5f_left/visual/ll_dg_mount.dae" />
+        <mesh filename="package://tesollo_openarm_adapter/meshes/openarm_dg5fs_adapter.stl" />
       </geometry>
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://dg_description/meshes/dg5f_left/collision/ll_dg_mount_c.STL" />
+        <mesh filename="package://tesollo_openarm_adapter/meshes/openarm_dg5fs_adapter.stl" />
       </geometry>
     </collision>
   </link>
   <joint name="lj_dg_base" type="fixed">
-    <origin xyz="0 0 0.004" rpy="0 0 0" />
+    <origin xyz="0 0 0.012" rpy="0 0 0" />
     <parent link="ll_dg_mount" />
     <child link="ll_dg_base" />
   </joint>

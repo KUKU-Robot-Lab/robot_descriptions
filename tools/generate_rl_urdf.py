@@ -31,6 +31,7 @@ ASSET_ROOTS = {
     "openarm_description": ROOT / "vendor" / "openarm_description",
     "dg_description": ROOT / "vendor" / "delto_m_ros2" / "dg_description",
     "tesollo_model": ROOT / "vendor" / "tesollo_model",
+    "tesollo_openarm_adapter": ROOT / "vendor" / "tesollo_openarm_adapter",
     "RH56F1": ROOT / "vendor" / "RH56F1",
 }
 
