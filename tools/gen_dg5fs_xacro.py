@@ -10,13 +10,13 @@ the same structure and naming convention the DG5F xacros use, and prepends the
 ``eef/tesollo_*_wrapper.xacro`` and ``tools/generate_rl_urdf.py``.
 
 The OpenArm-to-DG5F-S adapter plate (``vendor/tesollo_openarm_adapter``, from
-the user STEP "5FS Native Mount" adapter, 12mm AL6061) is inserted between the
+the user STEP "5FS Native Mount" adapter, 10mm AL6061) is inserted between the
 arm flange and the DG5F-S vendor mount. Link names keep the DG5F convention
 (``{lp}_dg_mount``) so the chain mirrors DG5F exactly:
 
     {side}_base_link
       -> adapter joint (z 0)      -> {lp}_dg_mount  (OpenArm-DG5F-S adapter plate)
-      -> {jp}_dg_base (z +0.012)  -> {lp}_dg_base   (DG5F-S vendor link_mount)
+      -> {jp}_dg_base (z +0.010)  -> {lp}_dg_base   (DG5F-S vendor link_mount)
       -> {jp}_dg_palm (z +0.015)  -> {lp}_dg_palm   (DG5F-S vendor link_base)
       -> finger chains            -> {lp}_dg_N_M / {lp}_dg_N_tip
 
@@ -39,15 +39,16 @@ SOURCE_DIR = VENDOR_DIR / "dg5fs"
 OUT_DIR = ROOT / "eef" / "dg5fs"
 
 # Seat height of the adapter plate: the "5FS Native Mount" OpenArm adapter
-# (vendor/tesollo_openarm_adapter, AL6061 Ø62 x 12mm flat plate). M3 taps
+# (vendor/tesollo_openarm_adapter, AL6061 Ø62 x 10mm flat plate). M3 taps
 # (PCD 38, 45 deg) on the bottom face meet the OpenArm J8_B flange; M6 taps
 # (PCD 50, 45 deg) + Ø6 pins (R25, 0/90 deg) on the top face match the
-# DG5F-S link_mount bottom holes; the Y=±29.5 flats coincide with the mount
-# flats, so the mount sits on the plate top with no rotation. 2026-12-14 (user STEP).
-ADAPTER_SEAT_Z = 0.012
+# DG5F-S link_mount bottom holes; the Y=±29 flats sit 0.5mm inside the mount
+# flats (±29.5), so the mount sits on the plate top with no rotation.
+# 2026-12-14 (user STEP, 12mm/70.2g) -> 2026-12-15 thinner revision (10mm, 58mm across flats).
+ADAPTER_SEAT_Z = 0.010
 ADAPTER_INERTIA = {
-    "ixx": "2.0272E-05", "ixy": "0", "ixz": "0",
-    "iyy": "2.1356E-05", "iyz": "0", "izz": "3.9934E-05",
+    "ixx": "1.7234E-05", "ixy": "0", "ixz": "0",
+    "iyy": "1.7643E-05", "iyz": "0", "izz": "3.3885E-05",
 }
 
 SIDE_CONFIG = {
@@ -56,7 +57,7 @@ SIDE_CONFIG = {
         "joint_prefix": "rj",
         "adapter_joint": "dummy_joint",
         "adapter_inertial": {
-            "origin_xyz": "0 0 0.0059723",
+            "origin_xyz": "0 0 0.0049521",
             "inertia": ADAPTER_INERTIA,
         },
     },
@@ -65,14 +66,14 @@ SIDE_CONFIG = {
         "joint_prefix": "lj",
         "adapter_joint": "base_joint2",
         "adapter_inertial": {
-            "origin_xyz": "0 0 0.0059723",
+            "origin_xyz": "0 0 0.0049521",
             "inertia": ADAPTER_INERTIA,
         },
     },
 }
-# Mass/inertia from the STEP solid: 26.02 cm^3 x AL6061 2.70 g/cm^3, inertia
+# Mass/inertia from the STEP solid: 22.12 cm^3 x AL6061 2.70 g/cm^3, inertia
 # about the COM (mesh frame = plate bottom centre, z up).
-ADAPTER_MASS = "0.0702"
+ADAPTER_MASS = "0.0597"
 ADAPTER_MESH = "package://tesollo_openarm_adapter/meshes/openarm_dg5fs_adapter.stl"
 
 MESH_URI_RE = re.compile(r"^package://meshes/(?P<rel>.+)$")

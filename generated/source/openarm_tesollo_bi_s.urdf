@@ -513,9 +513,9 @@
   </joint>
   <link name="ll_dg_mount">
     <inertial>
-      <origin rpy="0 0 0" xyz="0 0 0.0059723"/>
-      <mass value="0.0702"/>
-      <inertia ixx="2.0272E-05" ixy="0" ixz="0" iyy="2.1356E-05" iyz="0" izz="3.9934E-05"/>
+      <origin rpy="0 0 0" xyz="0 0 0.0049521"/>
+      <mass value="0.0597"/>
+      <inertia ixx="1.7234E-05" ixy="0" ixz="0" iyy="1.7643E-05" iyz="0" izz="3.3885E-05"/>
     </inertial>
     <visual>
       <geometry>
@@ -529,7 +529,7 @@
     </collision>
   </link>
   <joint name="lj_dg_base" type="fixed">
-    <origin rpy="0 0 0" xyz="0 0 0.012"/>
+    <origin rpy="0 0 0" xyz="0 0 0.01"/>
     <parent link="ll_dg_mount"/>
     <child link="ll_dg_base"/>
   </joint>
@@ -1250,9 +1250,9 @@
   </joint>
   <link name="rl_dg_mount">
     <inertial>
-      <origin rpy="0 0 0" xyz="0 0 0.0059723"/>
-      <mass value="0.0702"/>
-      <inertia ixx="2.0272E-05" ixy="0" ixz="0" iyy="2.1356E-05" iyz="0" izz="3.9934E-05"/>
+      <origin rpy="0 0 0" xyz="0 0 0.0049521"/>
+      <mass value="0.0597"/>
+      <inertia ixx="1.7234E-05" ixy="0" ixz="0" iyy="1.7643E-05" iyz="0" izz="3.3885E-05"/>
     </inertial>
     <visual>
       <geometry>
@@ -1266,7 +1266,7 @@
     </collision>
   </link>
   <joint name="rj_dg_base" type="fixed">
-    <origin rpy="0 0 0" xyz="0 0 0.012"/>
+    <origin rpy="0 0 0" xyz="0 0 0.01"/>
     <parent link="rl_dg_mount"/>
     <child link="rl_dg_base"/>
   </joint>
